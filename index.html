@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VinsChron Digital | Code Meets Creativity</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">VinsChron</span>
+                <span class="logo-dot">.</span>
+                <span class="logo-sub">Digital</span>
+            </a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="active"><i class="fas fa-home"></i> Home</a>
+                <a href="portfolio.html"><i class="fas fa-briefcase"></i> Portfolio</a>
+                <a href="blog.html"><i class="fas fa-blog"></i> Blog</a>
+                <a href="#services"><i class="fas fa-cogs"></i> Services</a>
+                <a href="#about"><i class="fas fa-user"></i> About</a>
+                <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+                <a href="login.html" class="btn-login"><i class="fas fa-sign-in-alt"></i> Login</a>
+                <a href="register.html" class="btn-register"><i class="fas fa-user-plus"></i> Register</a>
+            </div>
+            
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Code Meets</span>
+                    <span class="highlight">Creativity</span>
+                </h1>
+                <p class="hero-subtitle">Python • Data Science • Graphic Design • Web Development • Content Writing</p>
+                <p class="hero-desc">Where analytical precision meets artistic expression. Full-stack digital solutions tailored for the modern era.</p>
+                
+                <div class="hero-btns">
+                    <a href="register.html" class="btn-primary">
+                        <i class="fas fa-rocket"></i> Get Started
+                    </a>
+                    <a href="portfolio.html" class="btn-secondary">
+                        <i class="fas fa-eye"></i> View Portfolio
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="code-window">
+                    <div class="window-header">
+                        <div class="window-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="window-title">vinschron.py</span>
+                    </div>
+                    <div class="window-content">
+                        <pre><code># VinsChron Digital Solutions
+import creativity
+import technology
+
+class DigitalTransformation:
+    def __init__(self):
+        self.skills = {
+            'coding': ['Python', 'JavaScript', 'SQL'],
+            'design': ['Photoshop', 'Canva', 'UI/UX'],
+            'writing': ['Technical', 'Creative', 'SEO']
+        }
+    
+    def deliver_excellence(self):
+        return "Innovation + Precision"</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our <span class="gradient-text">Digital Arsenal</span></h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Python Development</h3>
+                    <p>Data Analysis, Automation, Web Apps with Python, Jupyter, R Studio</p>
+                    <div class="tech-tags">
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>Flask</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Data Science</h3>
+                    <p>SQL, Analytics, Visualization, Machine Learning, Predictive Models</p>
+                    <div class="tech-tags">
+                        <span>SQL</span>
+                        <span>R</span>
+                        <span>Pandas</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Graphic Design</h3>
+                    <p>Photoshop, Canva, Brand Identity, UI/UX Design, Digital Marketing Assets</p>
+                    <div class="tech-tags">
+                        <span>Photoshop</span>
+                        <span>Canva</span>
+                        <span>Figma</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3>Content Writing</h3>
+                    <p>Technical Documentation, Creative Writing, Blogs, SEO Content, Scripts</p>
+                    <div class="tech-tags">
+                        <span>SEO</span>
+                        <span>Blogging</span>
+                        <span>Technical</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Progress -->
+    <section class="skills">
+        <div class="container">
+            <h2 class="section-title">Skill <span class="gradient-text">Matrix</span></h2>
+            
+            <div class="skills-container">
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Python Programming</span>
+                        <span class="skill-percent" data-target="95">0%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Data Analysis</span>
+                        <span class="skill-percent" data-target="90">0%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Graphic Design</span>
+                        <span class="skill-percent" data-target="88">0%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="88"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Web Development</span>
+                        <span class="skill-percent" data-target="85">0%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Transform Your Digital Presence?</h2>
+            <p>Join VinsChron Digital and experience the perfect blend of technology and creativity.</p>
+            <a href="register.html" class="btn-cta">
+                <i class="fas fa-user-plus"></i> Create Free Account
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>VinsChron Digital</h3>
+                    <p>Where every pixel has purpose and every line of code tells a story.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="#services">Services</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="#">Python Development</a>
+                    <a href="#">Data Science</a>
+                    <a href="#">Graphic Design</a>
+                    <a href="#">Content Writing</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> contact@vinschron.com</p>
+                    <p><i class="fas fa-phone"></i> +91 XXXXX XXXXX</p>
+                    <p><i class="fas fa-map-marker-alt"></i> India</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 VinsChron Digital. All rights reserved.</p>
+                <p>Made with <i class="fas fa-heart pulse"></i> by Vishal</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
